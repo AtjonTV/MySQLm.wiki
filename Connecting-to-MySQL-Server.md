@@ -2,7 +2,7 @@
 
 The first and easy way to connect to an MySQL Server is to use auto-connect:
 
-* &gt;?php
+* &lt;?php
 *    include 'https://raw.githubusercontent.com/AtjonTV/MySQLm/dev-1.3/src/MySQLm.php';
 *    // MySQLm::__construct takes 5 arguments: server, port, user, password, database 
 *    $msql = new MySQLm("database-server.com", 3306, "myusername", "userspassword", "databasename");
@@ -11,7 +11,7 @@ The first and easy way to connect to an MySQL Server is to use auto-connect:
 
 The second and also easy way to connect, is using connect();
 
-* <? php
+* &lt;?php
 *  include 'https://raw.githubusercontent.com/AtjonTV/MySQLm/dev-1.3/src/MySQLm.php';
 *  // MySQLm::__construct can be used without any real arguments
 *  $msql = new MySQLm("", "", "", "", "");
@@ -22,7 +22,7 @@ The second and also easy way to connect, is using connect();
 
 The third way is to connect without a given database and manualy use one
 
-* <? php
+* &lt;?php
 *  include 'https://raw.githubusercontent.com/AtjonTV/MySQLm/dev-1.3/src/MySQLm.php';
 *  // MySQLm::__construct can be used without any real arguments
 *  $msql = new MySQLm("", "", "", "", "");
