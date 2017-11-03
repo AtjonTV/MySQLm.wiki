@@ -1,4 +1,7 @@
 # How to include
+Use this to include the newest Development Version:
+`https://raw.githubusercontent.com/AtjonTV/MySQLm/dev-1.4/src/MySQLm.php`
+
 ![This image should be loaded here -> http://dl.atvg-studios.at/_github_wiki/_mysqlm/including.png](http://dl.atvg-studios.at/_github_wiki/_mysqlm/including.png)
 
 # demo.php.ini
