@@ -1,0 +1,1 @@
+Copyright 2015-2018 ATVG-Studios | This is a Software Licensed under the _**[Open Source Project License](http://open-source-project-license.atvg-studios.at)**_ by ATVG-Studios
