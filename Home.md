@@ -2,7 +2,7 @@ Welcome to the MySQLm wiki!
 
 This wiki is for the version **[1.4.0](https://gist.github.com/AtjonTV/6040e71b114a52189405084ad0832bc0#v140)**, even if the tutorials show the including of **dev-1.3**!
 
-This wiki works for the most in version **[1.5.0](https://gist.github.com/AtjonTV/6040e71b114a52189405084ad0832bc0#v150)**, some functions changed. ([An updated version for 1.5.0 is on the way, the first 5 tutorials are done.](https://atjontv.github.io/MySQLm/))
+This wiki works for the most in version **[1.5.0](https://gist.github.com/AtjonTV/6040e71b114a52189405084ad0832bc0#v150)**, some functions changed. ([An updated version for 1.5.0 is on the way, the first 7 tutorials are done.](https://atjontv.github.io/MySQLm/))
 
 Here are the links:
 1. Lets get Started: https://github.com/AtjonTV/MySQLm/wiki/1-Getting-Started
