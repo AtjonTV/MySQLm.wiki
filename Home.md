@@ -2,6 +2,10 @@ Welcome to the MySQLm wiki!
 
 This wiki is for the version **[1.5.10](https://gitlab.atvg-studios.at/root/MySQLm/tags/v1.5.10)**.
 
+This is a much more detaild and better documented wiki version to bring a finishing touch to this project.
+
+If you require support, want to report a bug or place a wish, please use [this](https://gitlab.atvg-studios.at/root/MySQLm/issues) bugtracker.
+
 Here are the links:  
 1. [Lets get Started](1-Getting-Started.md)
 2. [Connecting to a Server](2-Connecting.md)

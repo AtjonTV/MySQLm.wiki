@@ -1,40 +1,78 @@
-# [MySQLm::__construct & MySQLm::connect & MySQLm::connect_ndb]
+# Connecting to a Server
 
-**__construct** New Format for **1.5.0**:
+**Constructor**:
 
-`$msql = new MySQLm('host', 'port', 'user', 'pass', 'database', 'charset');`
+The Constructor can be used to directly connect to a Database-Sever when creating the MySQLm object.
 
-MySQL Default Port: 3306
+There are a view default values:
 
-MySQL Default Charset: utf-8 (Leave blank for utf8 autoselect)
+* Port: 3306
+* Charset: utf-8
+
+Structure:
+
+1. Server Address
+2. Server Port
+3. Server User
+4. Server Password
+5. Database Name
+6. Charset
 
 Excemple:
 
-* `$msql = new MySQLm('lcoalhost', 3306, 'localuser', 'localpass', 'database', 'utf8');`
-* `$msql = new MySQLm('lcoalhost', 3306, 'localuser', 'localpass', 'database', '');`
+```php
+$msql = new MySQLm('localhost', 3306, 'localuser', 'localpass', 'database', 'utf8');
+```
 
 ***
 
-**connect** New Format for **1.5.0**:
+**Function connect()**:
 
-`$msql->connect('host', 'port', 'user', 'pass', 'database', 'charset');`
+The Connect method can be used to change to a different Database-Server on an existing object.
+
+There are a view default values:
+
+* Port: 3306
+* Charset: utf-8
+
+Structure:
+
+1. Server Address
+2. Server Port
+3. Server User
+4. Server Password
+5. Database Name
+6. Charset
 
 Excemple:
 
-* `$msql = new MySQLm('','','','','','');`
-* `$msql->connect('lcoalhost', 3306, 'localuser', 'localpass', 'database', 'utf8');`
-* `$msql->connect('lcoalhost', 3306, 'localuser', 'localpass', 'database', '');`
+```php
+$msql = new MySQLm('','','','','','');
+$msql->connect('localhost', 3306, 'localuser', 'localpass', 'database', 'utf8');
+```
 
 ***
 
-**connect_ndb** New Format for **1.5.0**:
+**Function connect_ndb()**:
 
-`$msql->connect_ndb('host', 'port', 'user', 'pass', 'charset');`
+The Connect-NoDatabase method can be used to change to a different Database-SErver on an existing object without selecting a Database.
+
+There are a view default values:
+
+* Port: 3306
+* Charset: utf-8
+
+Structure:
+
+1. Server Address
+2. Server Port
+3. Server User
+4. Server Password
+6. Charset
 
 Excemple:
 
-* `$msql = new MySQLm('','','','','','');`
-* `$msql->connect_ndb('lcoalhost', 3306, 'localuser', 'localpass', 'utf8');`
-* `$msql->connect_ndb('lcoalhost', 3306, 'localuser', 'localpass', '');`
-
-![This image should be loaded here -> http://dl.atvg-studios.at/_github_wiki/_mysqlm/connecting.png](http://dl.atvg-studios.at/_github_wiki/_mysqlm/connecting.png)
+```php
+$msql = new MySQLm('','','','','','');
+$msql->connect_ndb('localhost', 3306, 'localuser', 'localpass', 'utf8');
+```

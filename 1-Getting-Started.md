@@ -3,6 +3,6 @@ To include MySQLm you need to download it and place it besides your PHP Script.
 
 You can then include it like so:
 
-'''php
+```php
 include 'MySQLm.php';
-'''
+```
