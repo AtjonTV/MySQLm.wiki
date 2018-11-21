@@ -2,7 +2,7 @@
 
 **Function executeInsert()**:
 
-The executeInsert method can be used to insert Databases and Tables.
+The executeInsert method can be used to insert into Tables.
 
 The function requieres the full SQL-Query without the `INSERT` keyword.
 
