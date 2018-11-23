@@ -1,6 +1,6 @@
 Welcome to the MySQLm wiki!
 
-This wiki is for the version **[1.5.10](https://gitlab.atvg-studios.at/root/MySQLm/tags/v1.5.10)**.
+This wiki is for the version **[1.5.11](https://gitlab.atvg-studios.at/root/MySQLm/tags/v1.5.11)**.
 
 This is a much more detaild and better documented wiki version to bring a finishing touch to this project.
 
